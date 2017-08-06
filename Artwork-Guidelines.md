@@ -13,3 +13,5 @@ The artwork should also stand alone on its own page and preferably fill that pag
 My personal preference is for such artworks not to have sound, but I think that's really up to the artist. Even so, perhaps being able to disable the sound with `?sound=0` would be good.
 
 The goal here is to celebrate art that comes alive somehow with code, so ideally we're looking for things that wouldn't be mistaken for still images or videos. This probably means some kind of nondeterministic animation, either with randomness or with enough complexity that it doesn't just feel like a looping GIF. If it's code that generates a different still image every time it runs, it should automatically rerun itself from time to time, so it stays fresh. Of course these aren't hard rules… Just things to aim for.
+
+These guidelines are a work in progress… Please discuss them here if you have any critiques: https://github.com/pixfabrik/artywidget/issues/9
