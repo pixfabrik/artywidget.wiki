@@ -8,7 +8,7 @@ I'm interested in all sorts of art, from [abstract geometries](http://www.artasi
 
 Not requiring interaction is important, so the artwork can be played on passive screens and enjoyed like a painting or sculpture. Interactive art is great, but that's not what we're trying to do here. In addition to not requiring interaction, preferably there's no visible UI either. If your piece does support interaction and does have UI, I propose the convention of adding `?ui=0` to disable the UI.
 
-The artwork should also stand alone on its own page and preferably fill that page. Descriptive text about the artwork, for instance, belongs on a different page. Again think of a painting hanging on the wall.
+Since we'll be embedding the artwork, it should also stand alone on its own page and preferably fill that page. Descriptive text about the artwork, for instance, belongs on a different page. Again think of a painting hanging on the wall.
 
 My personal preference is for such artworks not to have sound, but I think that's really up to the artist. Even so, perhaps being able to disable the sound with `?sound=0` would be good.
 
